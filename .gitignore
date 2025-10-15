@@ -1,0 +1,15 @@
+# Ignore environment variables
+.env
+
+# Ignore Python cache folders
+__pycache__/
+
+# Ignore data files
+*.csv
+*.txt
+
+# Ignore NLTK downloads
+nltk_data/
+
+# Optional: ignore logs
+*.log
